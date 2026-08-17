@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --color-nba-purple: #552583;
+  --color-nba-purple-light: #7b3bc4;
+  --color-nba-purple-dark: #3c1a5c;
+  --color-nba-gold: #fdb927;
+  --color-nba-gold-light: #ffd466;
+
+  --color-ink: #09090d;
+  --color-surface: #121218;
+  --color-surface-2: #181820;
+  --color-surface-3: #1f1f2a;
+  --color-line: #262633;
+  --color-line-strong: #33333f;
+
+  --color-foreground: #f2f2f6;
+  --color-muted: #9b9ba8;
+  --color-dim: #6b6b78;
+
+  --color-win: #2fbf71;
+  --color-loss: #f2576b;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas,
+    monospace;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-ink);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+#root {
+  min-height: 100svh;
+}
+
+::selection {
+  background: var(--color-nba-purple);
+  color: #fff;
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-line-strong);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-dim);
+}
+
+/* Recharts dark theming */
+.recharts-cartesian-axis-tick text,
+.recharts-polar-angle-axis-tick text {
+  fill: var(--color-muted);
+  font-size: 11px;
+}
+.recharts-cartesian-grid line {
+  stroke: var(--color-line);
+}
+.recharts-tooltip-cursor {
+  fill: rgba(85, 37, 131, 0.08);
+}
+.recharts-legend-item-text {
+  color: var(--color-muted) !important;
+  font-size: 12px;
+}
+.recharts-reference-line line {
+  stroke: var(--color-line-strong);
+  stroke-dasharray: 4 4;
+}
