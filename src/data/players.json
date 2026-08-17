@@ -1,0 +1,140 @@
+[
+  {
+    "id": 1641720,
+    "name": "Jalen Hood-Schifino",
+    "jerseyNumber": 0
+  },
+  {
+    "id": 1626156,
+    "name": "D'Angelo Russell",
+    "position": "PG",
+    "jerseyNumber": 1
+  },
+  {
+    "id": 1629020,
+    "name": "Jarred Vanderbilt",
+    "position": "C",
+    "jerseyNumber": 2
+  },
+  {
+    "id": 203076,
+    "name": "Anthony Davis",
+    "position": "C",
+    "jerseyNumber": 3
+  },
+  {
+    "id": 1642261,
+    "name": "Dalton Knecht",
+    "position": "SG",
+    "jerseyNumber": 4
+  },
+  {
+    "id": 1629629,
+    "name": "Cam Reddish",
+    "position": "SG",
+    "jerseyNumber": 5
+  },
+  {
+    "id": 1629216,
+    "name": "Gabe Vincent",
+    "position": "PG",
+    "jerseyNumber": 7
+  },
+  {
+    "id": 1642355,
+    "name": "Bronny James",
+    "position": "PG",
+    "jerseyNumber": 9
+  },
+  {
+    "id": 1631132,
+    "name": "Christian Koloko",
+    "jerseyNumber": 10
+  },
+  {
+    "id": 1629637,
+    "name": "Jaxson Hayes",
+    "position": "C",
+    "jerseyNumber": 11
+  },
+  {
+    "id": 1631108,
+    "name": "Max Christie",
+    "position": "SG",
+    "jerseyNumber": 12
+  },
+  {
+    "id": 1630559,
+    "name": "Austin Reaves",
+    "position": "SG",
+    "jerseyNumber": 15
+  },
+  {
+    "id": 1627827,
+    "name": "Dorian Finney-Smith",
+    "position": "SF",
+    "jerseyNumber": 17
+  },
+  {
+    "id": 1641721,
+    "name": "Maxwell Lewis",
+    "jerseyNumber": 20
+  },
+  {
+    "id": 1629003,
+    "name": "Shake Milton",
+    "position": "SG",
+    "jerseyNumber": 20
+  },
+  {
+    "id": 2544,
+    "name": "LeBron James",
+    "position": "PF",
+    "jerseyNumber": 23
+  },
+  {
+    "id": 203458,
+    "name": "Alex Len",
+    "position": "C",
+    "jerseyNumber": 27
+  },
+  {
+    "id": 1629060,
+    "name": "Rui Hachimura",
+    "position": "SF",
+    "jerseyNumber": 28
+  },
+  {
+    "id": 1630692,
+    "name": "Jordan Goodwin",
+    "position": "SF",
+    "jerseyNumber": 30
+  },
+  {
+    "id": 1642439,
+    "name": "Quincy Olivari",
+    "jerseyNumber": 41
+  },
+  {
+    "id": 1641998,
+    "name": "Trey Jemison III",
+    "jerseyNumber": 55
+  },
+  {
+    "id": 1629029,
+    "name": "Luka Doncic",
+    "position": "PG",
+    "jerseyNumber": 77
+  },
+  {
+    "id": 202693,
+    "name": "Markieff Morris",
+    "position": "PF",
+    "jerseyNumber": 88
+  },
+  {
+    "id": 1642422,
+    "name": "Armel Traore",
+    "jerseyNumber": 94
+  }
+]
